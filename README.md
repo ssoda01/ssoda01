@@ -12,7 +12,7 @@
   - 专注显示AI工具余额的原生macOS菜单工具
     - [AICreditBar](https://github.com/FuyuMikanLab/ai-credit-bar)
   - 我正在提供的二次元相关的线上验证码服务
-    - [OshiPass](https://vrp-captcha-admin.vercel.app/)
+    - [OshiPass](https://captcha.vrfan.icu/)
 - 🌍 旧时代
   - 一个致敬duck-duck-duck的头像生成器
     - [GOOGOOCOO🪿](https://goocoo.vercel.app/)
